@@ -1,1 +1,1 @@
-# wordpress-cicd
+# WordPress CI/CD Pipeline - Test
